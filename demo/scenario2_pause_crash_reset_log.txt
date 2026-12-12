@@ -1,0 +1,83 @@
+READY - Arrange the windows, then press SPACE in the MMIO keyboard area.
+  [input] Space: start the run
+RUNNING - Press P before switching windows.
+Passed: 1 | Speed level: 1
+Passed: 2 | Speed level: 2
+Passed: 3 | Speed level: 2
+--- s2.before_pause ---
+s2.before_pause.game_state=1
+s2.before_pause.player_lane=1
+s2.before_pause.obstacle_lane=2
+s2.before_pause.obstacle_y=36
+s2.before_pause.score=3
+s2.before_pause.speed_level=2
+s2.before_pause.step_ms=120
+s2.before_pause.accumulator=0
+s2.before_pause.best_score=3
+  [input] P: pause
+PAUSED - Press P to resume.
+  [input] wait 2000 ms while paused (100 frames), pressing nothing
+  [input] D while paused (must be ignored)
+--- s2.paused ---
+s2.paused.game_state=2
+s2.paused.player_lane=1
+s2.paused.obstacle_lane=2
+s2.paused.obstacle_y=36
+s2.paused.score=3
+s2.paused.speed_level=2
+s2.paused.step_ms=120
+s2.paused.accumulator=0
+s2.paused.best_score=3
+  [input] P: resume
+RUNNING - Press P before switching windows.
+Passed: 4 | Speed level: 3
+Passed: 5 | Speed level: 3
+GAME OVER - Press R, then SPACE when ready.
+Session best: 5
+--- s2.crash ---
+s2.crash.game_state=3
+s2.crash.player_lane=1
+s2.crash.obstacle_lane=1
+s2.crash.obstacle_y=49
+s2.crash.score=5
+s2.crash.speed_level=3
+s2.crash.step_ms=100
+s2.crash.accumulator=0
+s2.crash.best_score=5
+  [input] A after the crash (must be ignored)
+  [input] wait 1000 ms after the crash
+--- s2.after_crash_input ---
+s2.after_crash_input.game_state=3
+s2.after_crash_input.player_lane=1
+s2.after_crash_input.obstacle_lane=1
+s2.after_crash_input.obstacle_y=49
+s2.after_crash_input.score=5
+s2.after_crash_input.speed_level=3
+s2.after_crash_input.step_ms=100
+s2.after_crash_input.accumulator=0
+s2.after_crash_input.best_score=5
+  [input] R: reset
+READY - Arrange the windows, then press SPACE in the MMIO keyboard area.
+--- s2.reset ---
+s2.reset.game_state=0
+s2.reset.player_lane=1
+s2.reset.obstacle_lane=0
+s2.reset.obstacle_y=20
+s2.reset.score=0
+s2.reset.speed_level=1
+s2.reset.step_ms=140
+s2.reset.accumulator=0
+s2.reset.best_score=5
+  [input] Space: start a second run
+RUNNING - Press P before switching windows.
+--- s2.restart ---
+s2.restart.game_state=1
+s2.restart.player_lane=1
+s2.restart.obstacle_lane=0
+s2.restart.obstacle_y=20
+s2.restart.score=0
+s2.restart.speed_level=1
+s2.restart.step_ms=140
+s2.restart.accumulator=0
+s2.restart.best_score=5
+

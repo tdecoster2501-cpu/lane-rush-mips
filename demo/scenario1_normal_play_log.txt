@@ -1,0 +1,35 @@
+READY - Arrange the windows, then press SPACE in the MMIO keyboard area.
+  [input] Space: start the run
+RUNNING - Press P before switching windows.
+Passed: 1 | Speed level: 1
+--- s1.mid ---
+s1.mid.game_state=1
+s1.mid.player_lane=1
+s1.mid.obstacle_lane=2
+s1.mid.obstacle_y=44
+s1.mid.score=1
+s1.mid.speed_level=1
+s1.mid.step_ms=140
+s1.mid.accumulator=0
+s1.mid.best_score=1
+Passed: 2 | Speed level: 2
+Passed: 3 | Speed level: 2
+  [pilot] press A -> lane 0 at t=23620 ms
+Passed: 4 | Speed level: 3
+Passed: 5 | Speed level: 3
+  [pilot] press D -> lane 1 at t=34880 ms
+Passed: 6 | Speed level: 4
+  [pilot] press A -> lane 0 at t=39780 ms
+Passed: 7 | Speed level: 4
+Passed: 8 | Speed level: 5
+--- s1.end ---
+s1.end.game_state=1
+s1.end.player_lane=0
+s1.end.obstacle_lane=1
+s1.end.obstacle_y=40
+s1.end.score=8
+s1.end.speed_level=5
+s1.end.step_ms=60
+s1.end.accumulator=0
+s1.end.best_score=8
+
