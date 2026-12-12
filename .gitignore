@@ -1,0 +1,4 @@
+tools/*.jar
+tests/_driver_*.asm
+demo/_work/
+__pycache__/
